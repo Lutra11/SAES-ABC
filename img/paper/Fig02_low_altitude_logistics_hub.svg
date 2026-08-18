@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+
+<defs>
+  <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+    <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.10"/>
+  </filter>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+    <path d="M2,2 L10,6 L2,10 Z" fill="#546E7A"/>
+  </marker>
+  <marker id="arrowBlue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+    <path d="M2,2 L10,6 L2,10 Z" fill="#1565C0"/>
+  </marker>
+  <style>
+    .title { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; font-weight: 700; fill: #263238; }
+    .sub { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; font-weight: 500; fill: #607D8B; }
+    .label { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; fill: #263238; }
+    .math { font-family: Cambria Math, STIX Two Math, Times New Roman, serif; fill: #263238; }
+  </style>
+</defs>
+
+<rect x="0.0" y="0.0" width="1600.0" height="1000.0" rx="0.0" fill="#FFFFFF" stroke="none" stroke-width="1.2"/>
+<text x="800.0" y="52.0" text-anchor="middle" class="title" font-size="30" font-weight="700" fill="#263238">Figure 2. Urban Low-Altitude Logistics Hub Scenario</text>
+<text x="800.0" y="88.0" text-anchor="middle" class="sub" font-size="17" font-weight="500" fill="#607D8B">Dynamic UAV landing requests, shared pads, priorities, and time-window constraints</text>
+<rect x="80.0" y="150.0" width="720.0" height="700.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="104.0" y="188.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#1565C0">Hub airspace and landing pads</text>
+<rect x="850.0" y="150.0" width="650.0" height="700.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="874.0" y="188.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#00897B">Dynamic request attributes</text>
+<line x1="130.0" y1="220.0" x2="130.0" y2="790.0" stroke="#EEF3F6" stroke-width="1" stroke-linecap="round"/>
+<line x1="225.0" y1="220.0" x2="225.0" y2="790.0" stroke="#EEF3F6" stroke-width="1" stroke-linecap="round"/>
+<line x1="320.0" y1="220.0" x2="320.0" y2="790.0" stroke="#EEF3F6" stroke-width="1" stroke-linecap="round"/>
+<line x1="415.0" y1="220.0" x2="415.0" y2="790.0" stroke="#EEF3F6" stroke-width="1" stroke-linecap="round"/>
+<line x1="510.0" y1="220.0" x2="510.0" y2="790.0" stroke="#EEF3F6" stroke-width="1" stroke-linecap="round"/>
+<line x1="605.0" y1="220.0" x2="605.0" y2="790.0" stroke="#EEF3F6" stroke-width="1" stroke-linecap="round"/>
+<line x1="700.0" y1="220.0" x2="700.0" y2="790.0" stroke="#EEF3F6" stroke-width="1" stroke-linecap="round"/>
+<line x1="130.0" y1="220.0" x2="760.0" y2="220.0" stroke="#EEF3F6" stroke-width="1" stroke-linecap="round"/>
+<line x1="130.0" y1="300.0" x2="760.0" y2="300.0" stroke="#EEF3F6" stroke-width="1" stroke-linecap="round"/>
+<line x1="130.0" y1="380.0" x2="760.0" y2="380.0" stroke="#EEF3F6" stroke-width="1" stroke-linecap="round"/>
+<line x1="130.0" y1="460.0" x2="760.0" y2="460.0" stroke="#EEF3F6" stroke-width="1" stroke-linecap="round"/>
+<line x1="130.0" y1="540.0" x2="760.0" y2="540.0" stroke="#EEF3F6" stroke-width="1" stroke-linecap="round"/>
+<line x1="130.0" y1="620.0" x2="760.0" y2="620.0" stroke="#EEF3F6" stroke-width="1" stroke-linecap="round"/>
+<line x1="130.0" y1="700.0" x2="760.0" y2="700.0" stroke="#EEF3F6" stroke-width="1" stroke-linecap="round"/>
+<line x1="130.0" y1="780.0" x2="760.0" y2="780.0" stroke="#EEF3F6" stroke-width="1" stroke-linecap="round"/>
+<rect x="192.0" y="566.0" width="116.0" height="68.0" rx="14.0" fill="#FBFDFF" stroke="#1565C0" stroke-width="2"/>
+<circle cx="250.0" cy="600.0" r="14.0" fill="#FFF3C4" stroke="#FFE082" stroke-width="2"/>
+<text x="250.0" y="655.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#1565C0">Landing pad P1</text>
+<rect x="392.0" y="526.0" width="116.0" height="68.0" rx="14.0" fill="#FBFDFF" stroke="#2E7D32" stroke-width="2"/>
+<circle cx="450.0" cy="560.0" r="14.0" fill="#FFF3C4" stroke="#FFE082" stroke-width="2"/>
+<text x="450.0" y="615.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#2E7D32">Landing pad P2</text>
+<rect x="582.0" y="596.0" width="116.0" height="68.0" rx="14.0" fill="#FBFDFF" stroke="#6A5ACD" stroke-width="2"/>
+<circle cx="640.0" cy="630.0" r="14.0" fill="#FFF3C4" stroke="#FFE082" stroke-width="2"/>
+<text x="640.0" y="685.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#6A5ACD">Landing pad P3</text>
+<circle cx="185.0" cy="300.0" r="18.0" fill="#BBDEFB" stroke="#90A4AE" stroke-width="1.5"/>
+<line x1="155.0" y1="284.0" x2="215.0" y2="316.0" stroke="#607D8B" stroke-width="2" stroke-linecap="round"/>
+<line x1="155.0" y1="316.0" x2="215.0" y2="284.0" stroke="#607D8B" stroke-width="2" stroke-linecap="round"/>
+<text x="185.0" y="345.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#263238">U1</text>
+<circle cx="375.0" cy="270.0" r="18.0" fill="#C8E6C9" stroke="#90A4AE" stroke-width="1.5"/>
+<line x1="345.0" y1="254.0" x2="405.0" y2="286.0" stroke="#607D8B" stroke-width="2" stroke-linecap="round"/>
+<line x1="345.0" y1="286.0" x2="405.0" y2="254.0" stroke="#607D8B" stroke-width="2" stroke-linecap="round"/>
+<text x="375.0" y="315.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#263238">U2</text>
+<circle cx="555.0" cy="320.0" r="18.0" fill="#FFD0D0" stroke="#90A4AE" stroke-width="1.5"/>
+<line x1="525.0" y1="304.0" x2="585.0" y2="336.0" stroke="#607D8B" stroke-width="2" stroke-linecap="round"/>
+<line x1="525.0" y1="336.0" x2="585.0" y2="304.0" stroke="#607D8B" stroke-width="2" stroke-linecap="round"/>
+<text x="555.0" y="365.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#263238">U3</text>
+<circle cx="675.0" cy="455.0" r="18.0" fill="#E1BEE7" stroke="#90A4AE" stroke-width="1.5"/>
+<line x1="645.0" y1="439.0" x2="705.0" y2="471.0" stroke="#607D8B" stroke-width="2" stroke-linecap="round"/>
+<line x1="645.0" y1="471.0" x2="705.0" y2="439.0" stroke="#607D8B" stroke-width="2" stroke-linecap="round"/>
+<text x="675.0" y="500.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#263238">U4</text>
+<circle cx="305.0" cy="425.0" r="18.0" fill="#FFF3C4" stroke="#90A4AE" stroke-width="1.5"/>
+<line x1="275.0" y1="409.0" x2="335.0" y2="441.0" stroke="#607D8B" stroke-width="2" stroke-linecap="round"/>
+<line x1="275.0" y1="441.0" x2="335.0" y2="409.0" stroke="#607D8B" stroke-width="2" stroke-linecap="round"/>
+<text x="305.0" y="470.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#263238">U5</text>
+<path d="M185,315 C210,430 220,515 250,565" fill="none" stroke="#1565C0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M375,285 C420,380 440,480 450,525" fill="none" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M555,335 C600,430 630,525 640,595" fill="none" stroke="#E05555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M675,470 C665,520 650,575 640,595" fill="none" stroke="#6A5ACD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#arrow)"/>
+<path d="M305,440 C270,500 260,550 250,565" fill="none" stroke="#DAA520" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#arrow)"/>
+<rect x="900.0" y="240.0" width="230.0" height="34.0" rx="17.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="1.0"/>
+<text x="1015.0" y="262.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#1565C0">arrival release r_i</text>
+<text x="1160.0" y="262.0" text-anchor="start" class="label" font-size="14" font-weight="500" fill="#607D8B">dynamic task enters after release time</text>
+<rect x="900.0" y="340.0" width="230.0" height="34.0" rx="17.0" fill="#FFF3C4" stroke="#FFE082" stroke-width="1.0"/>
+<text x="1015.0" y="362.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#DAA520">landing window [E_i, L_i]</text>
+<text x="1160.0" y="362.0" text-anchor="start" class="label" font-size="14" font-weight="500" fill="#607D8B">feasible landing interval around target T_i</text>
+<rect x="900.0" y="440.0" width="230.0" height="34.0" rx="17.0" fill="#FFD0D0" stroke="#EF9A9A" stroke-width="1.0"/>
+<text x="1015.0" y="462.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#E05555">priority weight w_i</text>
+<text x="1160.0" y="462.0" text-anchor="start" class="label" font-size="14" font-weight="500" fill="#607D8B">urgent missions receive larger penalty</text>
+<rect x="900.0" y="540.0" width="230.0" height="34.0" rx="17.0" fill="#C8E6C9" stroke="#A5D6A7" stroke-width="1.0"/>
+<text x="1015.0" y="562.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#2E7D32">safe interval s_ij</text>
+<text x="1160.0" y="562.0" text-anchor="start" class="label" font-size="14" font-weight="500" fill="#607D8B">pad conflict and emergency separation</text>
+<rect x="900.0" y="640.0" width="230.0" height="34.0" rx="17.0" fill="#E1BEE7" stroke="#CE93D8" stroke-width="1.0"/>
+<text x="1015.0" y="662.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#6A5ACD">pad capacity</text>
+<text x="1160.0" y="662.0" text-anchor="start" class="label" font-size="14" font-weight="500" fill="#607D8B">limited simultaneous landing resources</text>
+<text x="1175.0" y="780.0" text-anchor="middle" class="label" font-size="18" font-weight="700" fill="#00897B">Goal: minimize weighted schedule deviation under constraints</text>
+</svg>

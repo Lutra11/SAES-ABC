@@ -1,0 +1,31 @@
+{
+  "scenario": {
+    "scenario_id": "D1",
+    "source_file": "20_0-0.csv",
+    "wind_case": "20_0-0",
+    "task_count": 20,
+    "pad_count": 1,
+    "dynamic_ratio": 0.2,
+    "emergency_ratio": 0.1,
+    "window_strength": "loose",
+    "seed_offset": 101,
+    "purpose": "small baseline dataset-driven scenario"
+  },
+  "base_seed": 2026,
+  "scenario_seed": 2127,
+  "repeat_count": 30,
+  "algorithm_seed_rule": "run_seed = base_seed + problem_index * 100 + repeat",
+  "time_unit": "minute",
+  "separation_unit": "minute",
+  "selected_task_count": 20,
+  "dynamic_task_count": 4,
+  "emergency_task_count": 2,
+  "battery_parameter": "battery_level_bi in (0, 1], lower values indicate stronger landing urgency",
+  "charging_parameter": "charging_efficiency_eta_i in [0, 1], higher values indicate faster recharge recovery",
+  "energy_embedding_rule": "b_i and eta_i are embedded into priority, time-window tightness, and late penalty",
+  "battery_level_mean": 0.532748,
+  "charging_efficiency_mean": 0.810524,
+  "low_battery_task_count": 4,
+  "task_file": "D1_tasks.csv",
+  "separation_file": "D1_separation.csv"
+}

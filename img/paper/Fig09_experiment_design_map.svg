@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+
+<defs>
+  <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+    <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.10"/>
+  </filter>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+    <path d="M2,2 L10,6 L2,10 Z" fill="#546E7A"/>
+  </marker>
+  <marker id="arrowBlue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+    <path d="M2,2 L10,6 L2,10 Z" fill="#1565C0"/>
+  </marker>
+  <style>
+    .title { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; font-weight: 700; fill: #263238; }
+    .sub { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; font-weight: 500; fill: #607D8B; }
+    .label { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; fill: #263238; }
+    .math { font-family: Cambria Math, STIX Two Math, Times New Roman, serif; fill: #263238; }
+  </style>
+</defs>
+
+<rect x="0.0" y="0.0" width="1600.0" height="1000.0" rx="0.0" fill="#FFFFFF" stroke="none" stroke-width="1.2"/>
+<text x="800.0" y="52.0" text-anchor="middle" class="title" font-size="30" font-weight="700" fill="#263238">Figure 9. Experimental Design Map</text>
+<text x="800.0" y="88.0" text-anchor="middle" class="sub" font-size="17" font-weight="500" fill="#607D8B">A complete validation framework for algorithm performance, robustness, and mechanism explanation</text>
+<rect x="90.0" y="170.0" width="310.0" height="610.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="114.0" y="208.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#1565C0">Benchmark functions</text>
+<rect x="455.0" y="170.0" width="310.0" height="610.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="479.0" y="208.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#00897B">Engineering scenarios</text>
+<rect x="820.0" y="170.0" width="310.0" height="610.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="844.0" y="208.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#E05555">Mechanism tests</text>
+<rect x="1185.0" y="170.0" width="310.0" height="610.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="1209.0" y="208.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#6A5ACD">Statistical analysis</text>
+<rect x="120.0" y="245.0" width="245.0" height="34.0" rx="17.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="1.0"/>
+<text x="242.5" y="267.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#1565C0">F1 Sphere</text>
+<rect x="120.0" y="318.0" width="245.0" height="34.0" rx="17.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="1.0"/>
+<text x="242.5" y="340.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#1565C0">F2 Rosenbrock</text>
+<rect x="120.0" y="391.0" width="245.0" height="34.0" rx="17.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="1.0"/>
+<text x="242.5" y="413.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#1565C0">F3 Rastrigin</text>
+<rect x="120.0" y="464.0" width="245.0" height="34.0" rx="17.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="1.0"/>
+<text x="242.5" y="486.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#1565C0">F4 Griewank</text>
+<rect x="120.0" y="537.0" width="245.0" height="34.0" rx="17.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="1.0"/>
+<text x="242.5" y="559.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#1565C0">F5 Ackley</text>
+<rect x="120.0" y="610.0" width="245.0" height="34.0" rx="17.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="1.0"/>
+<text x="242.5" y="632.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#1565C0">F6 Schwefel</text>
+<rect x="485.0" y="245.0" width="245.0" height="34.0" rx="17.0" fill="#B2DFDB" stroke="#80CBC4" stroke-width="1.0"/>
+<text x="607.5" y="267.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#00897B">S1 small static</text>
+<rect x="485.0" y="318.0" width="245.0" height="34.0" rx="17.0" fill="#B2DFDB" stroke="#80CBC4" stroke-width="1.0"/>
+<text x="607.5" y="340.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#00897B">S2 small dynamic</text>
+<rect x="485.0" y="391.0" width="245.0" height="34.0" rx="17.0" fill="#B2DFDB" stroke="#80CBC4" stroke-width="1.0"/>
+<text x="607.5" y="413.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#00897B">S3 medium static</text>
+<rect x="485.0" y="464.0" width="245.0" height="34.0" rx="17.0" fill="#B2DFDB" stroke="#80CBC4" stroke-width="1.0"/>
+<text x="607.5" y="486.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#00897B">S4 medium dynamic</text>
+<rect x="485.0" y="537.0" width="245.0" height="34.0" rx="17.0" fill="#B2DFDB" stroke="#80CBC4" stroke-width="1.0"/>
+<text x="607.5" y="559.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#00897B">S5 large static</text>
+<rect x="485.0" y="610.0" width="245.0" height="34.0" rx="17.0" fill="#B2DFDB" stroke="#80CBC4" stroke-width="1.0"/>
+<text x="607.5" y="632.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#00897B">S6 dynamic congestion</text>
+<rect x="850.0" y="245.0" width="245.0" height="34.0" rx="17.0" fill="#FFD0D0" stroke="#EF9A9A" stroke-width="1.0"/>
+<text x="972.5" y="267.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#E05555">w/o State</text>
+<rect x="850.0" y="318.0" width="245.0" height="34.0" rx="17.0" fill="#FFD0D0" stroke="#EF9A9A" stroke-width="1.0"/>
+<text x="972.5" y="340.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#E05555">w/o Switching</text>
+<rect x="850.0" y="391.0" width="245.0" height="34.0" rx="17.0" fill="#FFD0D0" stroke="#EF9A9A" stroke-width="1.0"/>
+<text x="972.5" y="413.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#E05555">w/o Directed Restart</text>
+<rect x="850.0" y="464.0" width="245.0" height="34.0" rx="17.0" fill="#FFD0D0" stroke="#EF9A9A" stroke-width="1.0"/>
+<text x="972.5" y="486.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#E05555">w/o Balance</text>
+<rect x="850.0" y="537.0" width="245.0" height="34.0" rx="17.0" fill="#FFD0D0" stroke="#EF9A9A" stroke-width="1.0"/>
+<text x="972.5" y="559.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#E05555">sensitivity of tau</text>
+<rect x="850.0" y="610.0" width="245.0" height="34.0" rx="17.0" fill="#FFD0D0" stroke="#EF9A9A" stroke-width="1.0"/>
+<text x="972.5" y="632.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#E05555">state-frequency analysis</text>
+<rect x="1215.0" y="245.0" width="245.0" height="34.0" rx="17.0" fill="#E1BEE7" stroke="#CE93D8" stroke-width="1.0"/>
+<text x="1337.5" y="267.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#6A5ACD">20 independent runs</text>
+<rect x="1215.0" y="318.0" width="245.0" height="34.0" rx="17.0" fill="#E1BEE7" stroke="#CE93D8" stroke-width="1.0"/>
+<text x="1337.5" y="340.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#6A5ACD">Best / Mean / Std</text>
+<rect x="1215.0" y="391.0" width="245.0" height="34.0" rx="17.0" fill="#E1BEE7" stroke="#CE93D8" stroke-width="1.0"/>
+<text x="1337.5" y="413.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#6A5ACD">runtime / evaluations</text>
+<rect x="1215.0" y="464.0" width="245.0" height="34.0" rx="17.0" fill="#E1BEE7" stroke="#CE93D8" stroke-width="1.0"/>
+<text x="1337.5" y="486.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#6A5ACD">Wilcoxon test</text>
+<rect x="1215.0" y="537.0" width="245.0" height="34.0" rx="17.0" fill="#E1BEE7" stroke="#CE93D8" stroke-width="1.0"/>
+<text x="1337.5" y="559.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#6A5ACD">Friedman ranking</text>
+<rect x="1215.0" y="610.0" width="245.0" height="34.0" rx="17.0" fill="#E1BEE7" stroke="#CE93D8" stroke-width="1.0"/>
+<text x="1337.5" y="632.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#6A5ACD">Holm post-hoc</text>
+<text x="800.0" y="875.0" text-anchor="middle" class="label" font-size="18" font-weight="700" fill="#607D8B">Fair comparison: same instance, same budget, same random-seed rule, identical metrics</text>
+<line x1="420.0" y1="475.0" x2="455.0" y2="475.0" stroke="#546E7A" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="785.0" y1="475.0" x2="820.0" y2="475.0" stroke="#546E7A" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1150.0" y1="475.0" x2="1185.0" y2="475.0" stroke="#546E7A" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+</svg>

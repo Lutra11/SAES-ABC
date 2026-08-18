@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+
+<defs>
+  <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+    <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.10"/>
+  </filter>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+    <path d="M2,2 L10,6 L2,10 Z" fill="#546E7A"/>
+  </marker>
+  <marker id="arrowBlue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+    <path d="M2,2 L10,6 L2,10 Z" fill="#1565C0"/>
+  </marker>
+  <style>
+    .title { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; font-weight: 700; fill: #263238; }
+    .sub { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; font-weight: 500; fill: #607D8B; }
+    .label { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; fill: #263238; }
+    .math { font-family: Cambria Math, STIX Two Math, Times New Roman, serif; fill: #263238; }
+  </style>
+</defs>
+
+<rect x="0.0" y="0.0" width="1600.0" height="1000.0" rx="0.0" fill="#FFFFFF" stroke="none" stroke-width="1.2"/>
+<text x="800.0" y="52.0" text-anchor="middle" class="title" font-size="30" font-weight="700" fill="#263238">Figure 12. Result Visualization and Statistical Testing Workflow</text>
+<text x="800.0" y="88.0" text-anchor="middle" class="sub" font-size="17" font-weight="500" fill="#607D8B">Use process-level plots and nonparametric tests to support reliable claims</text>
+<rect x="90.0" y="220.0" width="250.0" height="120.0" rx="22.0" fill="#FFFFFF" stroke="#1565C0" stroke-width="2" filter="url(#softShadow)"/>
+<rect x="118.0" y="242.0" width="194.0" height="34.0" rx="17.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="1.0"/>
+<text x="215.0" y="264.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#1565C0">20 independent runs</text>
+<text x="215.0" y="312.0" text-anchor="middle" class="label" font-size="13" font-weight="600" fill="#607D8B">raw results per algorithm</text>
+<rect x="430.0" y="130.0" width="280.0" height="120.0" rx="22.0" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2" filter="url(#softShadow)"/>
+<rect x="458.0" y="152.0" width="224.0" height="34.0" rx="17.0" fill="#C8E6C9" stroke="#A5D6A7" stroke-width="1.0"/>
+<text x="570.0" y="174.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#2E7D32">Convergence curves</text>
+<text x="570.0" y="222.0" text-anchor="middle" class="label" font-size="13" font-weight="600" fill="#607D8B">mean trajectory over iterations</text>
+<rect x="430.0" y="305.0" width="280.0" height="120.0" rx="22.0" fill="#FFFFFF" stroke="#E05555" stroke-width="2" filter="url(#softShadow)"/>
+<rect x="458.0" y="327.0" width="224.0" height="34.0" rx="17.0" fill="#FFD0D0" stroke="#EF9A9A" stroke-width="1.0"/>
+<text x="570.0" y="349.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#E05555">Boxplots</text>
+<text x="570.0" y="397.0" text-anchor="middle" class="label" font-size="13" font-weight="600" fill="#607D8B">distribution of final costs</text>
+<rect x="800.0" y="130.0" width="300.0" height="120.0" rx="22.0" fill="#FFFFFF" stroke="#6A5ACD" stroke-width="2" filter="url(#softShadow)"/>
+<rect x="828.0" y="152.0" width="244.0" height="34.0" rx="17.0" fill="#E1BEE7" stroke="#CE93D8" stroke-width="1.0"/>
+<text x="950.0" y="174.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#6A5ACD">State frequency</text>
+<text x="950.0" y="222.0" text-anchor="middle" class="label" font-size="13" font-weight="600" fill="#607D8B">explore / balance / exploit / restart</text>
+<rect x="800.0" y="305.0" width="300.0" height="120.0" rx="22.0" fill="#FFFFFF" stroke="#DAA520" stroke-width="2" filter="url(#softShadow)"/>
+<rect x="828.0" y="327.0" width="244.0" height="34.0" rx="17.0" fill="#FFF3C4" stroke="#FFE082" stroke-width="1.0"/>
+<text x="950.0" y="349.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#DAA520">Metric histories</text>
+<text x="950.0" y="397.0" text-anchor="middle" class="label" font-size="13" font-weight="600" fill="#607D8B">D^g, R^g, S^g, F^g over time</text>
+<rect x="1195.0" y="220.0" width="300.0" height="120.0" rx="22.0" fill="#FFFFFF" stroke="#00897B" stroke-width="2" filter="url(#softShadow)"/>
+<rect x="1223.0" y="242.0" width="244.0" height="34.0" rx="17.0" fill="#B2DFDB" stroke="#80CBC4" stroke-width="1.0"/>
+<text x="1345.0" y="264.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#00897B">Statistical tests</text>
+<text x="1345.0" y="312.0" text-anchor="middle" class="label" font-size="13" font-weight="600" fill="#607D8B">Wilcoxon, Friedman, Holm</text>
+<line x1="340.0" y1="280.0" x2="430.0" y2="190.0" stroke="#546E7A" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="340.0" y1="280.0" x2="430.0" y2="365.0" stroke="#546E7A" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="710.0" y1="190.0" x2="800.0" y2="190.0" stroke="#546E7A" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="710.0" y1="365.0" x2="800.0" y2="365.0" stroke="#546E7A" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1100.0" y1="190.0" x2="1195.0" y2="280.0" stroke="#546E7A" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1100.0" y1="365.0" x2="1195.0" y2="280.0" stroke="#546E7A" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="120.0" y="545.0" width="370.0" height="260.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="144.0" y="583.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#2E7D32">Convergence template</text>
+<line x1="175.0" y1="740.0" x2="420.0" y2="740.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="175.0" y1="645.0" x2="175.0" y2="740.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M180,730 C225,675 290,650 415,625" fill="none" stroke="#E05555" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180,720 C250,690 315,675 415,660" fill="none" stroke="#1565C0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="300.0" y="775.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#607D8B">schematic only, fill with measured data</text>
+<rect x="610.0" y="545.0" width="370.0" height="260.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="634.0" y="583.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#E05555">Boxplot template</text>
+<line x1="690.0" y1="640.0" x2="690.0" y2="735.0" stroke="#90A4AE" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="672.0" y="670.0" width="36.0" height="42.0" rx="5.0" fill="#BBDEFB" stroke="#B0BEC5" stroke-width="1.2"/>
+<line x1="668.0" y1="695.0" x2="712.0" y2="695.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="760.0" y1="640.0" x2="760.0" y2="735.0" stroke="#90A4AE" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="742.0" y="677.0" width="36.0" height="42.0" rx="5.0" fill="#C8E6C9" stroke="#B0BEC5" stroke-width="1.2"/>
+<line x1="738.0" y1="702.0" x2="782.0" y2="702.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="830.0" y1="640.0" x2="830.0" y2="735.0" stroke="#90A4AE" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="812.0" y="684.0" width="36.0" height="42.0" rx="5.0" fill="#FFD0D0" stroke="#B0BEC5" stroke-width="1.2"/>
+<line x1="808.0" y1="709.0" x2="852.0" y2="709.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="900.0" y1="640.0" x2="900.0" y2="735.0" stroke="#90A4AE" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="882.0" y="691.0" width="36.0" height="42.0" rx="5.0" fill="#E1BEE7" stroke="#B0BEC5" stroke-width="1.2"/>
+<line x1="878.0" y1="716.0" x2="922.0" y2="716.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="795.0" y="775.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#607D8B">final cost distributions</text>
+<rect x="1100.0" y="545.0" width="370.0" height="260.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="1124.0" y="583.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#6A5ACD">Mechanism explanation</text>
+<rect x="1160.0" y="705.0" width="180.0" height="24.0" rx="6.0" fill="#BBDEFB" stroke="#B0BEC5" stroke-width="1.2"/>
+<text x="1360.0" y="724.0" text-anchor="start" class="label" font-size="12" font-weight="700" fill="#263238">explore</text>
+<rect x="1160.0" y="670.0" width="150.0" height="24.0" rx="6.0" fill="#B2DFDB" stroke="#B0BEC5" stroke-width="1.2"/>
+<text x="1360.0" y="689.0" text-anchor="start" class="label" font-size="12" font-weight="700" fill="#263238">balance</text>
+<rect x="1160.0" y="635.0" width="120.0" height="24.0" rx="6.0" fill="#FFD0D0" stroke="#B0BEC5" stroke-width="1.2"/>
+<text x="1360.0" y="654.0" text-anchor="start" class="label" font-size="12" font-weight="700" fill="#263238">exploit</text>
+<rect x="1160.0" y="600.0" width="90.0" height="24.0" rx="6.0" fill="#E1BEE7" stroke="#B0BEC5" stroke-width="1.2"/>
+<text x="1360.0" y="619.0" text-anchor="start" class="label" font-size="12" font-weight="700" fill="#263238">restart</text>
+<text x="1285.0" y="775.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#607D8B">state-frequency evidence</text>
+</svg>

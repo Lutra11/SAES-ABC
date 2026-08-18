@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+
+<defs>
+  <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+    <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.10"/>
+  </filter>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+    <path d="M2,2 L10,6 L2,10 Z" fill="#546E7A"/>
+  </marker>
+  <marker id="arrowBlue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+    <path d="M2,2 L10,6 L2,10 Z" fill="#1565C0"/>
+  </marker>
+  <style>
+    .title { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; font-weight: 700; fill: #263238; }
+    .sub { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; font-weight: 500; fill: #607D8B; }
+    .label { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; fill: #263238; }
+    .math { font-family: Cambria Math, STIX Two Math, Times New Roman, serif; fill: #263238; }
+  </style>
+</defs>
+
+<rect x="0.0" y="0.0" width="1600.0" height="1000.0" rx="0.0" fill="#FFFFFF" stroke="none" stroke-width="1.2"/>
+<text x="800.0" y="52.0" text-anchor="middle" class="title" font-size="30" font-weight="700" fill="#263238">Figure 5. State-Awareness Metrics in SAES-ABC</text>
+<text x="800.0" y="88.0" text-anchor="middle" class="sub" font-size="17" font-weight="500" fill="#607D8B">Four online indicators describe population spread, progress, stagnation, and feasibility</text>
+<rect x="90.0" y="175.0" width="675.0" height="300.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="114.0" y="213.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#1565C0">Diversity</text>
+<rect x="120.0" y="245.0" width="210.0" height="34.0" rx="17.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="1.0"/>
+<text x="225.0" y="267.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#1565C0">Exploration demand</text>
+<text x="130.0" y="325.0" text-anchor="start" class="math" font-size="20" font-weight="600" fill="#263238">D^g = 1/(SN*D) sum ||x_i^g - x_best^g||_2</text>
+<line x1="530.0" y1="400.0" x2="700.0" y2="400.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="530.0" y1="310.0" x2="530.0" y2="400.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<circle cx="480.0" cy="255.0" r="8.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="1"/>
+<circle cx="520.0" cy="220.0" r="8.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="1"/>
+<circle cx="560.0" cy="280.0" r="8.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="1"/>
+<circle cx="620.0" cy="230.0" r="8.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="1"/>
+<circle cx="610.0" cy="305.0" r="8.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="1"/>
+<circle cx="545.0" cy="255.0" r="12.0" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<rect x="835.0" y="175.0" width="675.0" height="300.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="859.0" y="213.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#2E7D32">Improvement rate</text>
+<rect x="865.0" y="245.0" width="210.0" height="34.0" rx="17.0" fill="#C8E6C9" stroke="#A5D6A7" stroke-width="1.0"/>
+<text x="970.0" y="267.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#2E7D32">Recent progress</text>
+<text x="875.0" y="325.0" text-anchor="start" class="math" font-size="20" font-weight="600" fill="#263238">R^g = |f_best^{g-h} - f_best^g| / max(|f_best^{g-h}|, eps)</text>
+<line x1="1275.0" y1="400.0" x2="1445.0" y2="400.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="1275.0" y1="310.0" x2="1275.0" y2="400.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M1290,385 C1325,345 1385,353 1440,320" fill="none" stroke="#2E7D32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="90.0" y="545.0" width="675.0" height="300.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="114.0" y="583.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#E05555">Stagnation count</text>
+<rect x="120.0" y="615.0" width="210.0" height="34.0" rx="17.0" fill="#FFD0D0" stroke="#EF9A9A" stroke-width="1.0"/>
+<text x="225.0" y="637.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#E05555">Restart pressure</text>
+<text x="130.0" y="695.0" text-anchor="start" class="math" font-size="20" font-weight="600" fill="#263238">S^g = consecutive generations without significant improvement</text>
+<line x1="530.0" y1="770.0" x2="700.0" y2="770.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="530.0" y1="680.0" x2="530.0" y2="770.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M540,715 L695,715 L695,765" fill="none" stroke="#E05555" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="625.0" y="795.0" text-anchor="middle" class="label" font-size="14" font-weight="700" fill="#E05555">plateau</text>
+<rect x="835.0" y="545.0" width="675.0" height="300.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="859.0" y="583.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#DAA520">Feasible ratio</text>
+<rect x="865.0" y="615.0" width="210.0" height="34.0" rx="17.0" fill="#FFF3C4" stroke="#FFE082" stroke-width="1.0"/>
+<text x="970.0" y="637.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#DAA520">Constraint quality</text>
+<text x="875.0" y="695.0" text-anchor="start" class="math" font-size="20" font-weight="600" fill="#263238">F^g = N_feasible / SN</text>
+<line x1="1275.0" y1="770.0" x2="1445.0" y2="770.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="1275.0" y1="680.0" x2="1275.0" y2="770.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<rect x="1290.0" y="715.0" width="22.0" height="55.0" rx="5.0" fill="#C8E6C9" stroke="#B0BEC5" stroke-width="1.2"/>
+<rect x="1324.0" y="690.0" width="22.0" height="80.0" rx="5.0" fill="#C8E6C9" stroke="#B0BEC5" stroke-width="1.2"/>
+<rect x="1358.0" y="705.0" width="22.0" height="65.0" rx="5.0" fill="#FFF3C4" stroke="#B0BEC5" stroke-width="1.2"/>
+<rect x="1392.0" y="675.0" width="22.0" height="95.0" rx="5.0" fill="#C8E6C9" stroke="#B0BEC5" stroke-width="1.2"/>
+<text x="800.0" y="910.0" text-anchor="middle" class="math" font-size="22" font-weight="700" fill="#6A5ACD">state = phi(D^g, R^g, S^g, F^g) -&gt; search behavior</text>
+</svg>

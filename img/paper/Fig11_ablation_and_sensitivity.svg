@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+
+<defs>
+  <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+    <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.10"/>
+  </filter>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+    <path d="M2,2 L10,6 L2,10 Z" fill="#546E7A"/>
+  </marker>
+  <marker id="arrowBlue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+    <path d="M2,2 L10,6 L2,10 Z" fill="#1565C0"/>
+  </marker>
+  <style>
+    .title { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; font-weight: 700; fill: #263238; }
+    .sub { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; font-weight: 500; fill: #607D8B; }
+    .label { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; fill: #263238; }
+    .math { font-family: Cambria Math, STIX Two Math, Times New Roman, serif; fill: #263238; }
+  </style>
+</defs>
+
+<rect x="0.0" y="0.0" width="1600.0" height="1000.0" rx="0.0" fill="#FFFFFF" stroke="none" stroke-width="1.2"/>
+<text x="800.0" y="52.0" text-anchor="middle" class="title" font-size="30" font-weight="700" fill="#263238">Figure 11. Ablation and Parameter Sensitivity Plan</text>
+<text x="800.0" y="88.0" text-anchor="middle" class="sub" font-size="17" font-weight="500" fill="#607D8B">Separate the contribution of state recognition, switching, restart, and key thresholds</text>
+<rect x="90.0" y="170.0" width="650.0" height="650.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="114.0" y="208.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#E05555">Ablation variants</text>
+<rect x="140.0" y="228.0" width="48.0" height="48.0" rx="8.0" fill="#C8E6C9" stroke="#A5D6A7" stroke-width="1.1"/>
+<text x="164.0" y="258.7" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">B0</text>
+<text x="220.0" y="255.0" text-anchor="start" class="label" font-size="17" font-weight="700" fill="#2E7D32">SAES-ABC full model</text>
+<line x1="220.0" y1="275.0" x2="650.0" y2="275.0" stroke="#ECEFF1" stroke-width="2" stroke-linecap="round"/>
+<rect x="140.0" y="320.0" width="48.0" height="48.0" rx="8.0" fill="#FFD0D0" stroke="#EF9A9A" stroke-width="1.1"/>
+<text x="164.0" y="350.7" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">B1</text>
+<text x="220.0" y="347.0" text-anchor="start" class="label" font-size="17" font-weight="700" fill="#E05555">without state recognition</text>
+<line x1="220.0" y1="367.0" x2="650.0" y2="367.0" stroke="#ECEFF1" stroke-width="2" stroke-linecap="round"/>
+<rect x="140.0" y="412.0" width="48.0" height="48.0" rx="8.0" fill="#FFF3C4" stroke="#FFE082" stroke-width="1.1"/>
+<text x="164.0" y="442.7" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">B2</text>
+<text x="220.0" y="439.0" text-anchor="start" class="label" font-size="17" font-weight="700" fill="#DAA520">without dynamic switching</text>
+<line x1="220.0" y1="459.0" x2="650.0" y2="459.0" stroke="#ECEFF1" stroke-width="2" stroke-linecap="round"/>
+<rect x="140.0" y="504.0" width="48.0" height="48.0" rx="8.0" fill="#E1BEE7" stroke="#CE93D8" stroke-width="1.1"/>
+<text x="164.0" y="534.7" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">B3</text>
+<text x="220.0" y="531.0" text-anchor="start" class="label" font-size="17" font-weight="700" fill="#6A5ACD">without directed restart</text>
+<line x1="220.0" y1="551.0" x2="650.0" y2="551.0" stroke="#ECEFF1" stroke-width="2" stroke-linecap="round"/>
+<rect x="140.0" y="596.0" width="48.0" height="48.0" rx="8.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="1.1"/>
+<text x="164.0" y="626.7" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">B4</text>
+<text x="220.0" y="623.0" text-anchor="start" class="label" font-size="17" font-weight="700" fill="#1565C0">without balance state</text>
+<line x1="220.0" y1="643.0" x2="650.0" y2="643.0" stroke="#ECEFF1" stroke-width="2" stroke-linecap="round"/>
+<rect x="820.0" y="170.0" width="690.0" height="650.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="844.0" y="208.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#1565C0">Sensitivity parameters</text>
+<rect x="870.0" y="225.0" width="170.0" height="34.0" rx="17.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="1.0"/>
+<text x="955.0" y="247.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#1565C0">tau_D^H</text>
+<text x="1070.0" y="248.0" text-anchor="start" class="label" font-size="16" font-weight="600" fill="#263238">0.18 / 0.22 / 0.26 / 0.30</text>
+<line x1="1280.0" y1="263.0" x2="1430.0" y2="263.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="1280.0" y1="215.0" x2="1280.0" y2="263.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M1285,250 C1310,220 1360,265 1425,230" fill="none" stroke="#1565C0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="870.0" y="317.0" width="170.0" height="34.0" rx="17.0" fill="#B2DFDB" stroke="#80CBC4" stroke-width="1.0"/>
+<text x="955.0" y="339.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#00897B">tau_D^L</text>
+<text x="1070.0" y="340.0" text-anchor="start" class="label" font-size="16" font-weight="600" fill="#263238">0.05 / 0.08 / 0.12 / 0.16</text>
+<line x1="1280.0" y1="355.0" x2="1430.0" y2="355.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="1280.0" y1="307.0" x2="1280.0" y2="355.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M1285,342 C1310,312 1360,357 1425,322" fill="none" stroke="#00897B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="870.0" y="409.0" width="170.0" height="34.0" rx="17.0" fill="#FFD0D0" stroke="#EF9A9A" stroke-width="1.0"/>
+<text x="955.0" y="431.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#E05555">tau_S</text>
+<text x="1070.0" y="432.0" text-anchor="start" class="label" font-size="16" font-weight="600" fill="#263238">10 / 15 / 20 / 25</text>
+<line x1="1280.0" y1="447.0" x2="1430.0" y2="447.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="1280.0" y1="399.0" x2="1280.0" y2="447.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M1285,434 C1310,404 1360,449 1425,414" fill="none" stroke="#E05555" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="870.0" y="501.0" width="170.0" height="34.0" rx="17.0" fill="#E1BEE7" stroke="#CE93D8" stroke-width="1.0"/>
+<text x="955.0" y="523.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#6A5ACD">restart_ratio</text>
+<text x="1070.0" y="524.0" text-anchor="start" class="label" font-size="16" font-weight="600" fill="#263238">0.10 / 0.20 / 0.30 / 0.40</text>
+<line x1="1280.0" y1="539.0" x2="1430.0" y2="539.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="1280.0" y1="491.0" x2="1280.0" y2="539.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M1285,526 C1310,496 1360,541 1425,506" fill="none" stroke="#6A5ACD" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="870.0" y="593.0" width="170.0" height="34.0" rx="17.0" fill="#FFF3C4" stroke="#FFE082" stroke-width="1.0"/>
+<text x="955.0" y="615.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#DAA520">best_guidance</text>
+<text x="1070.0" y="616.0" text-anchor="start" class="label" font-size="16" font-weight="600" fill="#263238">0.30 / 0.45 / 0.55 / 0.70</text>
+<line x1="1280.0" y1="631.0" x2="1430.0" y2="631.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="1280.0" y1="583.0" x2="1280.0" y2="631.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M1285,618 C1310,588 1360,633 1425,598" fill="none" stroke="#DAA520" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="800.0" y="900.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#607D8B">Report Mean, Std, state frequency, and convergence speed for F3/F5/F6 and S4/S6</text>
+</svg>

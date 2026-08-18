@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+
+<defs>
+  <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+    <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.10"/>
+  </filter>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+    <path d="M2,2 L10,6 L2,10 Z" fill="#546E7A"/>
+  </marker>
+  <marker id="arrowBlue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+    <path d="M2,2 L10,6 L2,10 Z" fill="#1565C0"/>
+  </marker>
+  <style>
+    .title { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; font-weight: 700; fill: #263238; }
+    .sub { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; font-weight: 500; fill: #607D8B; }
+    .label { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; fill: #263238; }
+    .math { font-family: Cambria Math, STIX Two Math, Times New Roman, serif; fill: #263238; }
+  </style>
+</defs>
+
+<rect x="0.0" y="0.0" width="1600.0" height="1000.0" rx="0.0" fill="#FFFFFF" stroke="none" stroke-width="1.2"/>
+<text x="800.0" y="52.0" text-anchor="middle" class="title" font-size="30" font-weight="700" fill="#263238">Figure 6. State Transition Mechanism</text>
+<text x="800.0" y="88.0" text-anchor="middle" class="sub" font-size="17" font-weight="500" fill="#607D8B">SAES-ABC switches among exploration, balance, exploitation, and directed restart</text>
+<rect x="655.0" y="180.0" width="290.0" height="140.0" rx="26.0" fill="#FFFFFF" stroke="#1565C0" stroke-width="2" filter="url(#softShadow)"/>
+<rect x="708.0" y="208.0" width="184.0" height="34.0" rx="17.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="1.0"/>
+<text x="800.0" y="230.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#1565C0">Exploration</text>
+<text x="800.0" y="274.0" text-anchor="middle" class="label" font-size="14" font-weight="600" fill="#607D8B">high D^g</text>
+<rect x="975.0" y="435.0" width="290.0" height="140.0" rx="26.0" fill="#FFFFFF" stroke="#00897B" stroke-width="2" filter="url(#softShadow)"/>
+<rect x="1028.0" y="463.0" width="184.0" height="34.0" rx="17.0" fill="#B2DFDB" stroke="#80CBC4" stroke-width="1.0"/>
+<text x="1120.0" y="485.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#00897B">Balance</text>
+<text x="1120.0" y="529.0" text-anchor="middle" class="label" font-size="14" font-weight="600" fill="#607D8B">moderate D^g, feasible F^g</text>
+<rect x="655.0" y="690.0" width="290.0" height="140.0" rx="26.0" fill="#FFFFFF" stroke="#E05555" stroke-width="2" filter="url(#softShadow)"/>
+<rect x="708.0" y="718.0" width="184.0" height="34.0" rx="17.0" fill="#FFD0D0" stroke="#EF9A9A" stroke-width="1.0"/>
+<text x="800.0" y="740.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#E05555">Exploitation</text>
+<text x="800.0" y="784.0" text-anchor="middle" class="label" font-size="14" font-weight="600" fill="#607D8B">low D^g, stable best</text>
+<rect x="335.0" y="435.0" width="290.0" height="140.0" rx="26.0" fill="#FFFFFF" stroke="#6A5ACD" stroke-width="2" filter="url(#softShadow)"/>
+<rect x="388.0" y="463.0" width="184.0" height="34.0" rx="17.0" fill="#E1BEE7" stroke="#CE93D8" stroke-width="1.0"/>
+<text x="480.0" y="485.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#6A5ACD">Directed restart</text>
+<text x="480.0" y="529.0" text-anchor="middle" class="label" font-size="14" font-weight="600" fill="#607D8B">large S^g or weak R^g</text>
+<circle cx="800.0" cy="505.0" r="78.0" fill="#FFF3C4" stroke="#FFE082" stroke-width="2"/>
+<text x="800.0" y="497.0" text-anchor="middle" class="label" font-size="18" font-weight="700" fill="#263238">Online</text>
+<text x="800.0" y="525.0" text-anchor="middle" class="label" font-size="18" font-weight="700" fill="#263238">state sensing</text>
+<path d="M875,290 C1030,340 1100,390 1110,435" fill="none" stroke="#546E7A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1110,575 C1040,665 935,730 875,750" fill="none" stroke="#546E7A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M725,750 C600,700 510,625 500,575" fill="none" stroke="#546E7A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M500,435 C560,340 660,285 725,260" fill="none" stroke="#546E7A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M650,505 L575,505" fill="none" stroke="#6A5ACD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7" marker-end="url(#arrow)"/>
+<path d="M950,505 L1045,505" fill="none" stroke="#00897B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7" marker-end="url(#arrow)"/>
+<text x="135.0" y="790.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">Transition examples:</text>
+<text x="135.0" y="811.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">D^g high -&gt; exploration</text>
+<text x="135.0" y="832.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">D^g low + progress -&gt; exploitation</text>
+<text x="135.0" y="853.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">S^g large + R^g weak -&gt; directed restart</text>
+<text x="135.0" y="874.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">F^g low -&gt; feasibility-aware balance</text>
+</svg>

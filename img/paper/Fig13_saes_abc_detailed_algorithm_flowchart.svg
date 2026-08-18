@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2350" viewBox="0 0 1800 2350">
+
+<defs>
+  <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+    <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.10"/>
+  </filter>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+    <path d="M2,2 L10,6 L2,10 Z" fill="#546E7A"/>
+  </marker>
+  <marker id="arrowBlue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+    <path d="M2,2 L10,6 L2,10 Z" fill="#1565C0"/>
+  </marker>
+  <style>
+    .title { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; font-weight: 700; fill: #263238; }
+    .sub { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; font-weight: 500; fill: #607D8B; }
+    .label { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; fill: #263238; }
+    .math { font-family: Cambria Math, STIX Two Math, Times New Roman, serif; fill: #263238; }
+  </style>
+</defs>
+
+<rect x="0.0" y="0.0" width="1800.0" height="2350.0" rx="0.0" fill="#FFFFFF" stroke="none" stroke-width="1.2"/>
+<text x="900.0" y="52.0" text-anchor="middle" class="title" font-size="30" font-weight="700" fill="#263238">Figure 13. Detailed Flowchart of SAES-ABC</text>
+<text x="900.0" y="88.0" text-anchor="middle" class="sub" font-size="17" font-weight="500" fill="#607D8B">Implementation-aligned procedure: state sensing, portfolio candidate search, directed restart, refinement, and output logging</text>
+<rect x="65.0" y="104.0" width="1670.0" height="44.0" rx="14.0" fill="#FBFDFF" stroke="#1565C0" stroke-width="1.4"/>
+<text x="900.0" y="133.0" text-anchor="middle" class="label" font-size="16" font-weight="700" fill="#1565C0">Input and initialization</text>
+<rect x="120.0" y="180.0" width="360.0" height="150.0" rx="18.0" fill="#FFFFFF" stroke="#1565C0" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="300.0" y="214.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#1565C0">Start / Inputs</text>
+<text x="144.0" y="248.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">objective or decoder f(x)</text>
+<text x="144.0" y="268.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">bounds [L_j, U_j], dimension D</text>
+<text x="144.0" y="288.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">SN, Gmax, limit, thresholds</text>
+<text x="144.0" y="308.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">random-key mode if bounds are [0,1]</text>
+<rect x="570.0" y="180.0" width="360.0" height="150.0" rx="18.0" fill="#FFFFFF" stroke="#00897B" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="750.0" y="214.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#00897B">Initialize population</text>
+<text x="594.0" y="248.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">sample SN food sources</text>
+<text x="594.0" y="268.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">evaluate each source</text>
+<text x="594.0" y="288.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">fitness_i = 1 / (1 + f_i)</text>
+<text x="594.0" y="308.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">trial_i = 0</text>
+<rect x="1020.0" y="180.0" width="360.0" height="150.0" rx="18.0" fill="#FFFFFF" stroke="#6A5ACD" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="1200.0" y="214.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#6A5ACD">Initialize records</text>
+<text x="1044.0" y="248.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">set global best x_best</text>
+<text x="1044.0" y="268.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">best_history &lt;- f_best</text>
+<text x="1044.0" y="288.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">state_history &lt;- empty</text>
+<text x="1044.0" y="308.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">metrics_history &lt;- empty</text>
+<line x1="480.0" y1="255.0" x2="570.0" y2="255.0" stroke="#546E7A" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="930.0" y1="255.0" x2="1020.0" y2="255.0" stroke="#546E7A" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="65.0" y="369.0" width="1670.0" height="44.0" rx="14.0" fill="#FBFDFF" stroke="#6A5ACD" stroke-width="1.4"/>
+<text x="900.0" y="398.0" text-anchor="middle" class="label" font-size="16" font-weight="700" fill="#6A5ACD">Main loop for generation g = 1, 2, ..., Gmax</text>
+<rect x="120.0" y="445.0" width="420.0" height="178.0" rx="18.0" fill="#FFFFFF" stroke="#6A5ACD" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="330.0" y="479.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#6A5ACD">Compute online state metrics</text>
+<text x="144.0" y="513.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">D^g: normalized population diversity</text>
+<text x="144.0" y="533.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">R^g: improvement rate in window h</text>
+<text x="144.0" y="553.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">S^g: stagnation count</text>
+<text x="144.0" y="573.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">F^g: feasible-solution ratio</text>
+<text x="144.0" y="593.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">P_stag = min(1, S^g / tau_S)</text>
+<polygon points="820.0,439.0 1030.0,534.0 820.0,629.0 610.0,534.0" fill="#FFD0D0" stroke="#E05555" stroke-width="2.0"/>
+<text x="820.0" y="522.0" text-anchor="middle" class="label" font-size="15" font-weight="700" fill="#E05555">Determine State(g)</text>
+<text x="820.0" y="546.0" text-anchor="middle" class="label" font-size="12" font-weight="400" fill="#263238">RESTART if stagnated and low diversity</text>
+<text x="820.0" y="563.0" text-anchor="middle" class="label" font-size="12" font-weight="400" fill="#263238">EXPLORATION if high diversity and warmup</text>
+<text x="820.0" y="580.0" text-anchor="middle" class="label" font-size="12" font-weight="400" fill="#263238">EXPLOITATION if low diversity and feasible</text>
+<text x="820.0" y="597.0" text-anchor="middle" class="label" font-size="12" font-weight="400" fill="#263238">otherwise BALANCE</text>
+<rect x="1120.0" y="445.0" width="520.0" height="178.0" rx="18.0" fill="#FFFFFF" stroke="#00897B" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="1380.0" y="479.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#00897B">Append state and metrics</text>
+<text x="1144.0" y="513.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">metrics_history.append(D^g, R^g, S^g, F^g)</text>
+<text x="1144.0" y="533.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">state_history.append(State(g))</text>
+<text x="1144.0" y="553.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">select temporary search_state</text>
+<text x="1144.0" y="573.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">RESTART later maps to EXPLORATION or BALANCE</text>
+<line x1="540.0" y1="534.0" x2="610.0" y2="534.0" stroke="#546E7A" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1030.0" y1="534.0" x2="1120.0" y2="534.0" stroke="#546E7A" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="65.0" y="684.0" width="1670.0" height="44.0" rx="14.0" fill="#FBFDFF" stroke="#E05555" stroke-width="1.4"/>
+<text x="900.0" y="713.0" text-anchor="middle" class="label" font-size="16" font-weight="700" fill="#E05555">Restart branch and state-specific candidate policy</text>
+<polygon points="305.0,760.0 485.0,835.0 305.0,910.0 125.0,835.0" fill="#FFD0D0" stroke="#E05555" stroke-width="2.0"/>
+<text x="305.0" y="823.0" text-anchor="middle" class="label" font-size="15" font-weight="700" fill="#E05555">State == RESTART?</text>
+<text x="305.0" y="847.0" text-anchor="middle" class="label" font-size="12" font-weight="400" fill="#263238">triggered by S^g, D^g, R^g</text>
+<text x="305.0" y="864.0" text-anchor="middle" class="label" font-size="12" font-weight="400" fill="#263238">or exhausted trial indices</text>
+<rect x="600.0" y="750.0" width="440.0" height="185.0" rx="18.0" fill="#FFFFFF" stroke="#6A5ACD" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="820.0" y="784.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#6A5ACD">Directed restart</text>
+<text x="624.0" y="818.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">rank poor sources or exhausted sources</text>
+<text x="624.0" y="838.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">build candidate options:</text>
+<text x="624.0" y="858.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">  directed restart</text>
+<text x="624.0" y="878.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">  constrained restart if F^g &lt; 0.85</text>
+<text x="624.0" y="898.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">  opposition restart</text>
+<text x="624.0" y="918.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">  differential restart</text>
+<text x="624.0" y="938.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">replace by the best evaluated option</text>
+<rect x="1160.0" y="750.0" width="420.0" height="185.0" rx="18.0" fill="#FFFFFF" stroke="#00897B" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="1370.0" y="784.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#00897B">Set active search_state</text>
+<text x="1184.0" y="818.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">if restart was called:</text>
+<text x="1184.0" y="838.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">  F^g &gt;= 0.9 -&gt; EXPLORATION</text>
+<text x="1184.0" y="858.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">  otherwise -&gt; BALANCE</text>
+<text x="1184.0" y="878.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">else keep current state</text>
+<line x1="485.0" y1="835.0" x2="600.0" y2="835.0" stroke="#546E7A" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="540.0" y="816.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#E05555">yes</text>
+<path d="M305,910 C360,1010 1040,1010 1160,835" fill="none" stroke="#546E7A" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="350.0" y="963.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#00897B">no</text>
+<line x1="1040.0" y1="835.0" x2="1160.0" y2="835.0" stroke="#546E7A" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="65.0" y="994.0" width="1670.0" height="44.0" rx="14.0" fill="#FBFDFF" stroke="#1565C0" stroke-width="1.4"/>
+<text x="900.0" y="1023.0" text-anchor="middle" class="label" font-size="16" font-weight="700" fill="#1565C0">Employed bee and onlooker bee phases</text>
+<rect x="100.0" y="1070.0" width="355.0" height="205.0" rx="18.0" fill="#FFFFFF" stroke="#1565C0" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="277.5" y="1104.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#1565C0">For each food source x_i</text>
+<text x="124.0" y="1138.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">employed bee phase iterates i = 1..SN</text>
+<text x="124.0" y="1158.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">onlooker phase samples i by fitness probability</text>
+<text x="124.0" y="1178.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">onlooker candidate pool is larger</text>
+<text x="124.0" y="1198.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">same portfolio search interface is used</text>
+<rect x="520.0" y="1070.0" width="400.0" height="205.0" rx="18.0" fill="#FFFFFF" stroke="#00897B" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="720.0" y="1104.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#00897B">Generate base candidate</text>
+<text x="544.0" y="1138.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">select dimensions by state and phase</text>
+<text x="544.0" y="1158.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">EXPLORATION: large ABC/differential move</text>
+<text x="544.0" y="1178.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">BALANCE: best-guided + elite-guided update</text>
+<text x="544.0" y="1198.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">EXPLOITATION: local best/elite exploitation</text>
+<text x="544.0" y="1218.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">clip each variable into bounds</text>
+<rect x="985.0" y="1070.0" width="440.0" height="205.0" rx="18.0" fill="#FFFFFF" stroke="#6A5ACD" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="1205.0" y="1104.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#6A5ACD">Build portfolio candidate pool</text>
+<text x="1009.0" y="1138.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">always include base candidate</text>
+<text x="1009.0" y="1158.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">EXPLORATION: optional long jump</text>
+<text x="1009.0" y="1178.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">BALANCE: alternative + escape if stagnated</text>
+<text x="1009.0" y="1198.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">EXPLOITATION: intensified + best neighborhood</text>
+<text x="1009.0" y="1218.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">continuous mode keeps more escape/long-jump options</text>
+<rect x="1490.0" y="1070.0" width="230.0" height="205.0" rx="18.0" fill="#FFFFFF" stroke="#E05555" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="1605.0" y="1104.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#E05555">Portfolio selection</text>
+<text x="1514.0" y="1138.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">evaluate all candidates</text>
+<text x="1514.0" y="1158.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">choose argmin f(c)</text>
+<text x="1514.0" y="1178.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">respect pool limit</text>
+<text x="1514.0" y="1198.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">return best candidate</text>
+<line x1="455.0" y1="1172.0" x2="520.0" y2="1172.0" stroke="#546E7A" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="920.0" y1="1172.0" x2="985.0" y2="1172.0" stroke="#546E7A" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1425.0" y1="1172.0" x2="1490.0" y2="1172.0" stroke="#546E7A" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="65.0" y="1339.0" width="1670.0" height="44.0" rx="14.0" fill="#FBFDFF" stroke="#2E7D32" stroke-width="1.4"/>
+<text x="900.0" y="1368.0" text-anchor="middle" class="label" font-size="16" font-weight="700" fill="#2E7D32">Selection, enhancement, scout, and history update</text>
+<rect x="100.0" y="1415.0" width="330.0" height="170.0" rx="18.0" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="265.0" y="1449.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#2E7D32">Greedy selection</text>
+<text x="124.0" y="1483.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">if f(v_i) improves f(x_i):</text>
+<text x="124.0" y="1503.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">  x_i &lt;- v_i</text>
+<text x="124.0" y="1523.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">  trial_i &lt;- 0</text>
+<text x="124.0" y="1543.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">  update fitness_i</text>
+<text x="124.0" y="1563.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">else trial_i &lt;- trial_i + 1</text>
+<rect x="500.0" y="1415.0" width="350.0" height="170.0" rx="18.0" fill="#FFFFFF" stroke="#00897B" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="675.0" y="1449.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#00897B">Update global best</text>
+<text x="524.0" y="1483.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">if candidate improves x_best:</text>
+<text x="524.0" y="1503.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">  x_best &lt;- candidate</text>
+<text x="524.0" y="1523.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">  update best evaluation</text>
+<text x="524.0" y="1543.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">only significant improvement resets stagnation</text>
+<rect x="920.0" y="1415.0" width="360.0" height="170.0" rx="18.0" fill="#FFFFFF" stroke="#E05555" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="1100.0" y="1449.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#E05555">Best refinement phase</text>
+<text x="944.0" y="1483.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">skip in EXPLORATION</text>
+<text x="944.0" y="1503.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">Gaussian local refinement</text>
+<text x="944.0" y="1523.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">differential local refinement</text>
+<text x="944.0" y="1543.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">heavy-tail refinement when stagnated</text>
+<rect x="1350.0" y="1415.0" width="350.0" height="170.0" rx="18.0" fill="#FFFFFF" stroke="#6A5ACD" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="1525.0" y="1449.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#6A5ACD">Elite learning phase</text>
+<text x="1374.0" y="1483.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">skip in EXPLORATION</text>
+<text x="1374.0" y="1503.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">combine best, elite_a, elite_b, partner</text>
+<text x="1374.0" y="1523.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">mix with partner in BALANCE</text>
+<text x="1374.0" y="1543.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">insert if better than worst source</text>
+<line x1="430.0" y1="1500.0" x2="500.0" y2="1500.0" stroke="#546E7A" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="850.0" y1="1500.0" x2="920.0" y2="1500.0" stroke="#546E7A" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1280.0" y1="1500.0" x2="1350.0" y2="1500.0" stroke="#546E7A" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="260.0" y="1665.0" width="420.0" height="160.0" rx="18.0" fill="#FFFFFF" stroke="#DAA520" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="470.0" y="1699.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#DAA520">Scout bee phase</text>
+<text x="284.0" y="1733.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">find sources with trial_i &gt;= limit</text>
+<text x="284.0" y="1753.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">call directed restart on exhausted indices</text>
+<text x="284.0" y="1773.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">avoid fully random reset</text>
+<text x="284.0" y="1793.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">preserve useful elite information</text>
+<rect x="780.0" y="1665.0" width="420.0" height="160.0" rx="18.0" fill="#FFFFFF" stroke="#1565C0" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="990.0" y="1699.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#1565C0">Record generation outcome</text>
+<text x="804.0" y="1733.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">best_history.append(f_best)</text>
+<text x="804.0" y="1753.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">convergence curve is updated</text>
+<text x="804.0" y="1773.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">state and metric logs already stored</text>
+<text x="804.0" y="1793.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">cycle counter g increments</text>
+<polygon points="1440.0,1670.0 1620.0,1745.0 1440.0,1820.0 1260.0,1745.0" fill="#C8E6C9" stroke="#2E7D32" stroke-width="2.0"/>
+<text x="1440.0" y="1733.0" text-anchor="middle" class="label" font-size="15" font-weight="700" fill="#2E7D32">Termination?</text>
+<text x="1440.0" y="1757.0" text-anchor="middle" class="label" font-size="12" font-weight="400" fill="#263238">g &gt;= Gmax</text>
+<text x="1440.0" y="1774.0" text-anchor="middle" class="label" font-size="12" font-weight="400" fill="#263238">or external budget reached</text>
+<path d="M1510,1820 C1510,1960 1030,1960 880,1825" fill="none" stroke="#546E7A" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1240.0" y="1932.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#607D8B">no: next generation</text>
+<line x1="1200.0" y1="1745.0" x2="1260.0" y2="1745.0" stroke="#546E7A" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="680.0" y1="1745.0" x2="780.0" y2="1745.0" stroke="#546E7A" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="65.0" y="1964.0" width="1670.0" height="44.0" rx="14.0" fill="#FBFDFF" stroke="#2E7D32" stroke-width="1.4"/>
+<text x="900.0" y="1993.0" text-anchor="middle" class="label" font-size="16" font-weight="700" fill="#2E7D32">Outputs for paper experiments and mechanism explanation</text>
+<rect x="305.0" y="2045.0" width="360.0" height="155.0" rx="18.0" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="485.0" y="2079.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#2E7D32">Best solution</text>
+<text x="329.0" y="2113.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">best_position</text>
+<text x="329.0" y="2133.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">best_value</text>
+<text x="329.0" y="2153.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">landing order and landing time</text>
+<text x="329.0" y="2173.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">decoded schedule details if available</text>
+<rect x="720.0" y="2045.0" width="360.0" height="155.0" rx="18.0" fill="#FFFFFF" stroke="#1565C0" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="900.0" y="2079.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#1565C0">Process logs</text>
+<text x="744.0" y="2113.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">convergence_history</text>
+<text x="744.0" y="2133.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">state_history</text>
+<text x="744.0" y="2153.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">metrics_history</text>
+<text x="744.0" y="2173.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">runtime and evaluation statistics</text>
+<rect x="1135.0" y="2045.0" width="360.0" height="155.0" rx="18.0" fill="#FFFFFF" stroke="#6A5ACD" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="1315.0" y="2079.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#6A5ACD">Visualization support</text>
+<text x="1159.0" y="2113.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">convergence curves</text>
+<text x="1159.0" y="2133.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">state-frequency bars</text>
+<text x="1159.0" y="2153.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">D^g/R^g/S^g/F^g histories</text>
+<text x="1159.0" y="2173.0" text-anchor="start" class="label" font-size="13" font-weight="400" fill="#263238">ablation and sensitivity figures</text>
+<line x1="1440.0" y1="1820.0" x2="1440.0" y2="1990.0" stroke="#2E7D32" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="1485.0" y="1902.0" text-anchor="start" class="label" font-size="13" font-weight="700" fill="#2E7D32">yes</text>
+<line x1="1440.0" y1="1990.0" x2="1315.0" y2="2045.0" stroke="#546E7A" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1440.0" y1="1990.0" x2="900.0" y2="2045.0" stroke="#546E7A" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1440.0" y1="1990.0" x2="485.0" y2="2045.0" stroke="#546E7A" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="900.0" y="2285.0" text-anchor="middle" class="label" font-size="18" font-weight="700" fill="#607D8B">Key design idea: choose the search behavior from online state evidence, then select the best candidate from a state-specific portfolio.</text>
+</svg>

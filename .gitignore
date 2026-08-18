@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Generated experiment outputs
+code/Results/
+code/AlgorithmComparison/*_raw.csv
+code/AlgorithmComparison/*_summary.csv
+code/AlgorithmComparison/*_summary.md
+code/AlgorithmComparison/*_convergence*.csv
+
+# Local raw downloads are large; keep the public processed scenarios only.
+data/raw/
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*

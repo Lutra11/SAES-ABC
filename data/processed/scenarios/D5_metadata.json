@@ -1,0 +1,31 @@
+{
+  "scenario": {
+    "scenario_id": "D5",
+    "source_file": "20_270-10.csv",
+    "wind_case": "20_270-10",
+    "task_count": 200,
+    "pad_count": 3,
+    "dynamic_ratio": 0.5,
+    "emergency_ratio": 0.3,
+    "window_strength": "very_tight",
+    "seed_offset": 505,
+    "purpose": "large-scale high-dynamic high-priority stress scenario"
+  },
+  "base_seed": 2026,
+  "scenario_seed": 2531,
+  "repeat_count": 30,
+  "algorithm_seed_rule": "run_seed = base_seed + problem_index * 100 + repeat",
+  "time_unit": "minute",
+  "separation_unit": "minute",
+  "selected_task_count": 200,
+  "dynamic_task_count": 100,
+  "emergency_task_count": 60,
+  "battery_parameter": "battery_level_bi in (0, 1], lower values indicate stronger landing urgency",
+  "charging_parameter": "charging_efficiency_eta_i in [0, 1], higher values indicate faster recharge recovery",
+  "energy_embedding_rule": "b_i and eta_i are embedded into priority, time-window tightness, and late penalty",
+  "battery_level_mean": 0.634167,
+  "charging_efficiency_mean": 0.840124,
+  "low_battery_task_count": 12,
+  "task_file": "D5_tasks.csv",
+  "separation_file": "D5_separation.csv"
+}

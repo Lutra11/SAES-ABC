@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+
+<defs>
+  <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+    <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.10"/>
+  </filter>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+    <path d="M2,2 L10,6 L2,10 Z" fill="#546E7A"/>
+  </marker>
+  <marker id="arrowBlue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+    <path d="M2,2 L10,6 L2,10 Z" fill="#1565C0"/>
+  </marker>
+  <style>
+    .title { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; font-weight: 700; fill: #263238; }
+    .sub { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; font-weight: 500; fill: #607D8B; }
+    .label { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; fill: #263238; }
+    .math { font-family: Cambria Math, STIX Two Math, Times New Roman, serif; fill: #263238; }
+  </style>
+</defs>
+
+<rect x="0.0" y="0.0" width="1600.0" height="1000.0" rx="0.0" fill="#FFFFFF" stroke="none" stroke-width="1.2"/>
+<text x="800.0" y="52.0" text-anchor="middle" class="title" font-size="30" font-weight="700" fill="#263238">Figure 1. Research Framework of SAES-ABC</text>
+<text x="800.0" y="88.0" text-anchor="middle" class="sub" font-size="17" font-weight="500" fill="#607D8B">Problem-driven algorithm design for dynamic landing time-window optimization</text>
+<rect x="70.0" y="140.0" width="360.0" height="700.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="94.0" y="178.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#1565C0">Application context</text>
+<rect x="480.0" y="140.0" width="280.0" height="700.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="504.0" y="178.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#00897B">Problem model</text>
+<rect x="810.0" y="140.0" width="360.0" height="700.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="834.0" y="178.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#E05555">SAES-ABC core</text>
+<rect x="1220.0" y="140.0" width="310.0" height="700.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="1244.0" y="178.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#6A5ACD">Validation</text>
+<text x="105.0" y="215.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">Urban low-altitude logistics hub</text>
+<text x="105.0" y="236.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">multiple UAVs share landing pads</text>
+<text x="105.0" y="257.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">dynamic arrivals and urgent missions</text>
+<circle cx="160.0" cy="340.0" r="16.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="2"/>
+<path d="M142,336 l-22,-12 M178,336 l22,-12 M152,352 l-10,22 M168,352 l10,22" fill="none" stroke="#1565C0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="245.0" cy="300.0" r="16.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="2"/>
+<path d="M227,296 l-22,-12 M263,296 l22,-12 M237,312 l-10,22 M253,312 l10,22" fill="none" stroke="#1565C0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="320.0" cy="365.0" r="16.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="2"/>
+<path d="M302,361 l-22,-12 M338,361 l22,-12 M312,377 l-10,22 M328,377 l10,22" fill="none" stroke="#1565C0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="185.0" cy="505.0" r="16.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="2"/>
+<path d="M167,501 l-22,-12 M203,501 l22,-12 M177,517 l-10,22 M193,517 l10,22" fill="none" stroke="#1565C0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="330.0" cy="535.0" r="16.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="2"/>
+<path d="M312,531 l-22,-12 M348,531 l22,-12 M322,547 l-10,22 M338,547 l10,22" fill="none" stroke="#1565C0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="122.0" y="626.0" width="76.0" height="48.0" rx="12.0" fill="#F7FBFF" stroke="#90CAF9" stroke-width="1.6"/>
+<text x="160.0" y="655.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#1565C0">Pad 1</text>
+<rect x="232.0" y="626.0" width="76.0" height="48.0" rx="12.0" fill="#F7FBFF" stroke="#90CAF9" stroke-width="1.6"/>
+<text x="270.0" y="655.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#1565C0">Pad 2</text>
+<rect x="342.0" y="626.0" width="76.0" height="48.0" rx="12.0" fill="#F7FBFF" stroke="#90CAF9" stroke-width="1.6"/>
+<text x="380.0" y="655.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#1565C0">Pad 3</text>
+<text x="512.0" y="218.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">Decision variables:</text>
+<text x="512.0" y="239.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">landing order pi</text>
+<text x="512.0" y="260.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">landing time t_i</text>
+<text x="512.0" y="281.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">pad assignment p_i</text>
+<rect x="530.0" y="380.0" width="150.0" height="34.0" rx="17.0" fill="#FFF3C4" stroke="#FFE082" stroke-width="1.0"/>
+<text x="605.0" y="402.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#DAA520">time windows</text>
+<rect x="530.0" y="430.0" width="160.0" height="34.0" rx="17.0" fill="#C8E6C9" stroke="#A5D6A7" stroke-width="1.0"/>
+<text x="610.0" y="452.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#2E7D32">safe separation</text>
+<rect x="530.0" y="480.0" width="160.0" height="34.0" rx="17.0" fill="#FFD0D0" stroke="#EF9A9A" stroke-width="1.0"/>
+<text x="610.0" y="502.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#E05555">priority weight</text>
+<rect x="530.0" y="530.0" width="170.0" height="34.0" rx="17.0" fill="#E1BEE7" stroke="#CE93D8" stroke-width="1.0"/>
+<text x="615.0" y="552.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#6A5ACD">dynamic release</text>
+<text x="620.0" y="660.0" text-anchor="middle" class="math" font-size="18" font-weight="700" fill="#00897B">min  C(t, pi, p) + penalty</text>
+<text x="850.0" y="220.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">State-aware switching</text>
+<text x="850.0" y="241.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">Diversity D^g</text>
+<text x="850.0" y="262.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">Improvement rate R^g</text>
+<text x="850.0" y="283.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">Stagnation S^g</text>
+<text x="850.0" y="304.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">Feasible ratio F^g</text>
+<rect x="900.0" y="395.0" width="210.0" height="34.0" rx="17.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="1.0"/>
+<text x="1005.0" y="417.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#1565C0">Exploration</text>
+<rect x="900.0" y="455.0" width="210.0" height="34.0" rx="17.0" fill="#B2DFDB" stroke="#80CBC4" stroke-width="1.0"/>
+<text x="1005.0" y="477.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#00897B">Balance</text>
+<rect x="900.0" y="515.0" width="210.0" height="34.0" rx="17.0" fill="#FFD0D0" stroke="#EF9A9A" stroke-width="1.0"/>
+<text x="1005.0" y="537.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#E05555">Exploitation</text>
+<rect x="900.0" y="575.0" width="210.0" height="34.0" rx="17.0" fill="#E1BEE7" stroke="#CE93D8" stroke-width="1.0"/>
+<text x="1005.0" y="597.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#6A5ACD">Directed restart</text>
+<path d="M985,365 C1070,420 1070,560 985,635" fill="none" stroke="#546E7A" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7" marker-end="url(#arrow)"/>
+<text x="1255.0" y="220.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">Benchmark tests</text>
+<text x="1255.0" y="241.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">Sphere / Rastrigin / Ackley</text>
+<text x="1255.0" y="262.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">Engineering scenarios S1-S6</text>
+<text x="1255.0" y="283.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">Ablation and sensitivity</text>
+<text x="1255.0" y="304.0" text-anchor="start" class="label" font-size="15" font-weight="400" fill="#263238">Wilcoxon / Friedman / Holm</text>
+<line x1="1275.0" y1="695.0" x2="1460.0" y2="695.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="1275.0" y1="605.0" x2="1275.0" y2="695.0" stroke="#B0BEC5" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M1280,680 C1320,645 1360,635 1450,620" fill="none" stroke="#E05555" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1280,670 C1330,666 1390,646 1450,642" fill="none" stroke="#1565C0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1365.0" y="735.0" text-anchor="middle" class="label" font-size="15" font-weight="700" fill="#6A5ACD">evidence + explanation</text>
+<line x1="430.0" y1="490.0" x2="480.0" y2="490.0" stroke="#546E7A" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="760.0" y1="490.0" x2="810.0" y2="490.0" stroke="#546E7A" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1170.0" y1="490.0" x2="1220.0" y2="490.0" stroke="#546E7A" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+</svg>

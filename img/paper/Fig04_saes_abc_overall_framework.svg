@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+
+<defs>
+  <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+    <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.10"/>
+  </filter>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+    <path d="M2,2 L10,6 L2,10 Z" fill="#546E7A"/>
+  </marker>
+  <marker id="arrowBlue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+    <path d="M2,2 L10,6 L2,10 Z" fill="#1565C0"/>
+  </marker>
+  <style>
+    .title { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; font-weight: 700; fill: #263238; }
+    .sub { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; font-weight: 500; fill: #607D8B; }
+    .label { font-family: Poppins, Nunito, Segoe UI, Arial, sans-serif; fill: #263238; }
+    .math { font-family: Cambria Math, STIX Two Math, Times New Roman, serif; fill: #263238; }
+  </style>
+</defs>
+
+<rect x="0.0" y="0.0" width="1600.0" height="1000.0" rx="0.0" fill="#FFFFFF" stroke="none" stroke-width="1.2"/>
+<text x="800.0" y="52.0" text-anchor="middle" class="title" font-size="30" font-weight="700" fill="#263238">Figure 4. Overall Workflow of SAES-ABC</text>
+<text x="800.0" y="88.0" text-anchor="middle" class="sub" font-size="17" font-weight="500" fill="#607D8B">State sensing controls exploration, balance, exploitation, and directed restart inside the ABC framework</text>
+<rect x="75.0" y="210.0" width="185.0" height="95.0" rx="20.0" fill="#FFFFFF" stroke="#1565C0" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="167.5" y="245.0" text-anchor="middle" class="label" font-size="15" font-weight="700" fill="#263238">Initialize</text>
+<text x="167.5" y="267.0" text-anchor="middle" class="label" font-size="15" font-weight="700" fill="#263238">food sources</text>
+<rect x="305.0" y="210.0" width="205.0" height="95.0" rx="20.0" fill="#FFFFFF" stroke="#00897B" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="407.5" y="245.0" text-anchor="middle" class="label" font-size="15" font-weight="700" fill="#263238">Evaluate</text>
+<text x="407.5" y="267.0" text-anchor="middle" class="label" font-size="15" font-weight="700" fill="#263238">schedule cost</text>
+<rect x="555.0" y="210.0" width="220.0" height="95.0" rx="20.0" fill="#FFFFFF" stroke="#6A5ACD" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="665.0" y="245.0" text-anchor="middle" class="label" font-size="15" font-weight="700" fill="#263238">Sense state</text>
+<text x="665.0" y="267.0" text-anchor="middle" class="label" font-size="15" font-weight="700" fill="#263238">D,R,S,F</text>
+<rect x="820.0" y="210.0" width="220.0" height="95.0" rx="20.0" fill="#FFFFFF" stroke="#E05555" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="930.0" y="245.0" text-anchor="middle" class="label" font-size="15" font-weight="700" fill="#263238">Switch search</text>
+<text x="930.0" y="267.0" text-anchor="middle" class="label" font-size="15" font-weight="700" fill="#263238">behavior</text>
+<rect x="1085.0" y="210.0" width="205.0" height="95.0" rx="20.0" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="1187.5" y="245.0" text-anchor="middle" class="label" font-size="15" font-weight="700" fill="#263238">Greedy decode</text>
+<text x="1187.5" y="267.0" text-anchor="middle" class="label" font-size="15" font-weight="700" fill="#263238">and select</text>
+<rect x="1335.0" y="210.0" width="185.0" height="95.0" rx="20.0" fill="#FFFFFF" stroke="#DAA520" stroke-width="2.0" filter="url(#softShadow)"/>
+<text x="1427.5" y="245.0" text-anchor="middle" class="label" font-size="15" font-weight="700" fill="#263238">Update best</text>
+<text x="1427.5" y="267.0" text-anchor="middle" class="label" font-size="15" font-weight="700" fill="#263238">solution</text>
+<line x1="275.0" y1="257.5" x2="290.0" y2="257.5" stroke="#546E7A" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="525.0" y1="257.5" x2="540.0" y2="257.5" stroke="#546E7A" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="790.0" y1="257.5" x2="805.0" y2="257.5" stroke="#546E7A" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1055.0" y1="257.5" x2="1070.0" y2="257.5" stroke="#546E7A" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1305.0" y1="257.5" x2="1320.0" y2="257.5" stroke="#546E7A" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="90.0" y="410.0" width="320.0" height="360.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="114.0" y="448.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#1565C0">ABC population</text>
+<rect x="135.0" y="475.0" width="36.0" height="36.0" rx="8.0" fill="#BBDEFB" stroke="#B0BEC5" stroke-width="1.1"/>
+<text x="153.0" y="498.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">x1</text>
+<rect x="187.0" y="475.0" width="36.0" height="36.0" rx="8.0" fill="#C8E6C9" stroke="#B0BEC5" stroke-width="1.1"/>
+<text x="205.0" y="498.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">x2</text>
+<rect x="239.0" y="475.0" width="36.0" height="36.0" rx="8.0" fill="#FFD0D0" stroke="#B0BEC5" stroke-width="1.1"/>
+<text x="257.0" y="498.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">x3</text>
+<rect x="291.0" y="475.0" width="36.0" height="36.0" rx="8.0" fill="#E1BEE7" stroke="#B0BEC5" stroke-width="1.1"/>
+<text x="309.0" y="498.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">x4</text>
+<rect x="343.0" y="475.0" width="36.0" height="36.0" rx="8.0" fill="#FFF3C4" stroke="#B0BEC5" stroke-width="1.1"/>
+<text x="361.0" y="498.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">x5</text>
+<rect x="135.0" y="530.0" width="36.0" height="36.0" rx="8.0" fill="#C8E6C9" stroke="#B0BEC5" stroke-width="1.1"/>
+<text x="153.0" y="553.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">x2</text>
+<rect x="187.0" y="530.0" width="36.0" height="36.0" rx="8.0" fill="#FFD0D0" stroke="#B0BEC5" stroke-width="1.1"/>
+<text x="205.0" y="553.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">x3</text>
+<rect x="239.0" y="530.0" width="36.0" height="36.0" rx="8.0" fill="#E1BEE7" stroke="#B0BEC5" stroke-width="1.1"/>
+<text x="257.0" y="553.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">x4</text>
+<rect x="291.0" y="530.0" width="36.0" height="36.0" rx="8.0" fill="#FFF3C4" stroke="#B0BEC5" stroke-width="1.1"/>
+<text x="309.0" y="553.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">x5</text>
+<rect x="343.0" y="530.0" width="36.0" height="36.0" rx="8.0" fill="#BBDEFB" stroke="#B0BEC5" stroke-width="1.1"/>
+<text x="361.0" y="553.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">x6</text>
+<rect x="135.0" y="585.0" width="36.0" height="36.0" rx="8.0" fill="#FFD0D0" stroke="#B0BEC5" stroke-width="1.1"/>
+<text x="153.0" y="608.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">x3</text>
+<rect x="187.0" y="585.0" width="36.0" height="36.0" rx="8.0" fill="#E1BEE7" stroke="#B0BEC5" stroke-width="1.1"/>
+<text x="205.0" y="608.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">x4</text>
+<rect x="239.0" y="585.0" width="36.0" height="36.0" rx="8.0" fill="#FFF3C4" stroke="#B0BEC5" stroke-width="1.1"/>
+<text x="257.0" y="608.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">x5</text>
+<rect x="291.0" y="585.0" width="36.0" height="36.0" rx="8.0" fill="#BBDEFB" stroke="#B0BEC5" stroke-width="1.1"/>
+<text x="309.0" y="608.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">x6</text>
+<rect x="343.0" y="585.0" width="36.0" height="36.0" rx="8.0" fill="#C8E6C9" stroke="#B0BEC5" stroke-width="1.1"/>
+<text x="361.0" y="608.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">x7</text>
+<rect x="135.0" y="640.0" width="36.0" height="36.0" rx="8.0" fill="#E1BEE7" stroke="#B0BEC5" stroke-width="1.1"/>
+<text x="153.0" y="663.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">x4</text>
+<rect x="187.0" y="640.0" width="36.0" height="36.0" rx="8.0" fill="#FFF3C4" stroke="#B0BEC5" stroke-width="1.1"/>
+<text x="205.0" y="663.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">x5</text>
+<rect x="239.0" y="640.0" width="36.0" height="36.0" rx="8.0" fill="#BBDEFB" stroke="#B0BEC5" stroke-width="1.1"/>
+<text x="257.0" y="663.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">x6</text>
+<rect x="291.0" y="640.0" width="36.0" height="36.0" rx="8.0" fill="#C8E6C9" stroke="#B0BEC5" stroke-width="1.1"/>
+<text x="309.0" y="663.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">x7</text>
+<rect x="343.0" y="640.0" width="36.0" height="36.0" rx="8.0" fill="#FFD0D0" stroke="#B0BEC5" stroke-width="1.1"/>
+<text x="361.0" y="663.0" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">x8</text>
+<text x="250.0" y="720.0" text-anchor="middle" class="label" font-size="15" font-weight="700" fill="#607D8B">food source matrix X</text>
+<rect x="455.0" y="410.0" width="330.0" height="360.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="479.0" y="448.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#6A5ACD">State sensing layer</text>
+<rect x="505.0" y="500.0" width="46.0" height="46.0" rx="8.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="1.1"/>
+<text x="528.0" y="529.4" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">D^g</text>
+<rect x="571.0" y="500.0" width="46.0" height="46.0" rx="8.0" fill="#C8E6C9" stroke="#A5D6A7" stroke-width="1.1"/>
+<text x="594.0" y="529.4" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">R^g</text>
+<rect x="637.0" y="500.0" width="46.0" height="46.0" rx="8.0" fill="#FFD0D0" stroke="#EF9A9A" stroke-width="1.1"/>
+<text x="660.0" y="529.4" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">S^g</text>
+<rect x="703.0" y="500.0" width="46.0" height="46.0" rx="8.0" fill="#FFF3C4" stroke="#FFE082" stroke-width="1.1"/>
+<text x="726.0" y="529.4" text-anchor="middle" class="label" font-size="12" font-weight="700" fill="#263238">F^g</text>
+<path d="M515,640 C575,590 650,590 720,640" fill="none" stroke="#6A5ACD" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="620.0" y="690.0" text-anchor="middle" class="label" font-size="17" font-weight="700" fill="#6A5ACD">state classifier</text>
+<rect x="830.0" y="410.0" width="330.0" height="360.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="854.0" y="448.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#E05555">Switching search actions</text>
+<rect x="890.0" y="475.0" width="190.0" height="34.0" rx="17.0" fill="#BBDEFB" stroke="#90CAF9" stroke-width="1.0"/>
+<text x="985.0" y="497.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#1565C0">explore</text>
+<rect x="890.0" y="537.0" width="190.0" height="34.0" rx="17.0" fill="#B2DFDB" stroke="#80CBC4" stroke-width="1.0"/>
+<text x="985.0" y="559.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#00897B">balance</text>
+<rect x="890.0" y="599.0" width="190.0" height="34.0" rx="17.0" fill="#FFD0D0" stroke="#EF9A9A" stroke-width="1.0"/>
+<text x="985.0" y="621.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#E05555">exploit</text>
+<rect x="890.0" y="661.0" width="190.0" height="34.0" rx="17.0" fill="#E1BEE7" stroke="#CE93D8" stroke-width="1.0"/>
+<text x="985.0" y="683.0" text-anchor="middle" class="label" font-size="13" font-weight="700" fill="#6A5ACD">restart</text>
+<rect x="1205.0" y="410.0" width="295.0" height="360.0" rx="22.0" fill="#FFFFFF" stroke="#E0E6EA" stroke-width="1.0" filter="url(#softShadow)"/>
+<text x="1229.0" y="448.0" text-anchor="start" class="label" font-size="18" font-weight="700" fill="#2E7D32">Output</text>
+<text x="1250.0" y="500.0" text-anchor="start" class="label" font-size="16" font-weight="400" fill="#263238">best landing order</text>
+<text x="1250.0" y="536.0" text-anchor="start" class="label" font-size="16" font-weight="400" fill="#263238">landing timestamps</text>
+<text x="1250.0" y="572.0" text-anchor="start" class="label" font-size="16" font-weight="400" fill="#263238">pad assignment</text>
+<text x="1250.0" y="608.0" text-anchor="start" class="label" font-size="16" font-weight="400" fill="#263238">convergence history</text>
+<text x="1250.0" y="644.0" text-anchor="start" class="label" font-size="16" font-weight="400" fill="#263238">state and metric logs</text>
+<path d="M620,770 C770,850 1040,850 1360,770" fill="none" stroke="#546E7A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+<text x="980.0" y="880.0" text-anchor="middle" class="label" font-size="15" font-weight="700" fill="#607D8B">feedback from performance to next generation</text>
+</svg>

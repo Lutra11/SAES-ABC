@@ -1,0 +1,31 @@
+{
+  "scenario": {
+    "scenario_id": "D4",
+    "source_file": "20_180-10.csv",
+    "wind_case": "20_180-10",
+    "task_count": 100,
+    "pad_count": 3,
+    "dynamic_ratio": 0.4,
+    "emergency_ratio": 0.2,
+    "window_strength": "tight",
+    "seed_offset": 404,
+    "purpose": "multi-pad coordination under reverse-wind pressure"
+  },
+  "base_seed": 2026,
+  "scenario_seed": 2430,
+  "repeat_count": 30,
+  "algorithm_seed_rule": "run_seed = base_seed + problem_index * 100 + repeat",
+  "time_unit": "minute",
+  "separation_unit": "minute",
+  "selected_task_count": 100,
+  "dynamic_task_count": 40,
+  "emergency_task_count": 20,
+  "battery_parameter": "battery_level_bi in (0, 1], lower values indicate stronger landing urgency",
+  "charging_parameter": "charging_efficiency_eta_i in [0, 1], higher values indicate faster recharge recovery",
+  "energy_embedding_rule": "b_i and eta_i are embedded into priority, time-window tightness, and late penalty",
+  "battery_level_mean": 0.714998,
+  "charging_efficiency_mean": 0.841234,
+  "low_battery_task_count": 1,
+  "task_file": "D4_tasks.csv",
+  "separation_file": "D4_separation.csv"
+}
