@@ -1,0 +1,9 @@
+﻿experiment,rows,expected_rows,row_count_ok,finite_values_ok,fixed_fe_ok,passed
+main,1050,1050,True,True,True,True
+sensitivity,2700,2700,True,True,True,True
+ablation,1050,1050,True,True,True,True
+discrete,450,450,True,True,True,True
+exact,150,150,True,True,True,True
+dynamic,600,600,True,True,True,True
+constraints,750,750,True,True,True,True
+robustness,750,750,True,True,True,True

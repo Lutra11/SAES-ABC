@@ -15,6 +15,11 @@ code/AlgorithmComparison/*_summary.csv
 code/AlgorithmComparison/*_summary.md
 code/AlgorithmComparison/*_convergence*.csv
 
+# Per-run shards are intentionally excluded. The repository tracks merged
+# experiment data, statistics, figures, validation records, and reports.
+result/*/logs/
+result/**/.matplotlib/
+
 # Local raw downloads are large; keep the public processed scenarios only.
 data/raw/
 

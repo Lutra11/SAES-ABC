@@ -1,0 +1,42 @@
+[
+  {
+    "path": "C:\\SAES-ABC\\result\\01_main_equal_fe\\data\\main_comparison_raw.csv",
+    "bytes": 8561475,
+    "sha256": "a6923dea1b39e0774c8383f1e7d832817498f064e5d9bcfda57525a80ce4cfcf"
+  },
+  {
+    "path": "C:\\SAES-ABC\\result\\02_sensitivity\\data\\sensitivity_raw.csv",
+    "bytes": 22512606,
+    "sha256": "af59c5d0c3c6a1de6751aca90bf27956ed25b05eb7a94f2959f57bf1ecc190ad"
+  },
+  {
+    "path": "C:\\SAES-ABC\\result\\03_ablation\\data\\ablation_raw.csv",
+    "bytes": 8689465,
+    "sha256": "bf55af2a48b64f9a8f2ff971b1095f8561edf23bd496e98c5aeb3656a60a82f6"
+  },
+  {
+    "path": "C:\\SAES-ABC\\result\\04_discrete_operators\\data\\discrete_operator_raw.csv",
+    "bytes": 3905729,
+    "sha256": "bdc15b351708d8610a7b157dece4e2520d0e97e725023b359c80ca361700d810"
+  },
+  {
+    "path": "C:\\SAES-ABC\\result\\05_exact_validation\\data\\exact_small_instance.csv",
+    "bytes": 8784,
+    "sha256": "62f4a217a6dfd7eb126a27a7cb2acb872ca4db6c092b26e01e1cf9b859be191d"
+  },
+  {
+    "path": "C:\\SAES-ABC\\result\\06_dynamic_rolling\\data\\dynamic_rolling_horizon.csv",
+    "bytes": 61524,
+    "sha256": "c12679ea7874b68651444a8451ead17600b7237861748a4f390e94ef889e0836"
+  },
+  {
+    "path": "C:\\SAES-ABC\\result\\07_constraint_handling\\data\\constraint_handling_raw.csv",
+    "bytes": 6255798,
+    "sha256": "75393e868715e39e8cf82c7072c75f5d7b378802eb39e5e6913a0baa44a73f36"
+  },
+  {
+    "path": "C:\\SAES-ABC\\result\\08_robustness_complexity\\data\\robustness_raw.csv",
+    "bytes": 6207281,
+    "sha256": "ac34b47dfa8b56205ac88f5fd162ee8cdfca77cf638509be41308ab24404985e"
+  }
+]

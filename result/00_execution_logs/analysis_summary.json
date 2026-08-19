@@ -1,0 +1,58 @@
+{
+  "main": {
+    "overall_mean_ranks": {
+      "HHO": 1.5066666666666666,
+      "Gbest-ABC": 3.0833333333333335,
+      "DE": 4.013333333333334,
+      "SAES-ABC": 4.05,
+      "GWO": 4.123333333333333,
+      "MABC": 5.61,
+      "ABC": 5.613333333333333
+    },
+    "scenario_mean_winners": [
+      {
+        "scenario": "D1",
+        "algorithm": "Gbest-ABC"
+      },
+      {
+        "scenario": "D2",
+        "algorithm": "HHO"
+      },
+      {
+        "scenario": "D3",
+        "algorithm": "HHO"
+      },
+      {
+        "scenario": "D4",
+        "algorithm": "HHO"
+      },
+      {
+        "scenario": "D5",
+        "algorithm": "HHO"
+      }
+    ]
+  },
+  "sensitivity": {
+    "stable_parameter_count": 9,
+    "parameter_count": 10
+  },
+  "ablation": {
+    "best_mean_rank_variant": "w/o-EliteLearning"
+  },
+  "discrete": {
+    "best_mean_variant": "RandomKey-ProblemAwarePermutation"
+  },
+  "exact": {
+    "overall_optimum_hit_rate": 1.0
+  },
+  "dynamic": {
+    "best_mean_method": "EDD"
+  },
+  "constraints": {
+    "highest_feasible_strategy": "Repair"
+  },
+  "robustness": {
+    "empirical_time_slope": 1.1276540861604571,
+    "time_fit_r_squared": 0.9912046224287864
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "experiment": "main",
+      "rows": 1050,
+      "expected_rows": 1050,
+      "row_count_ok": true,
+      "finite_values_ok": true,
+      "fixed_fe_ok": true,
+      "passed": true
+    },
+    {
+      "experiment": "sensitivity",
+      "rows": 2700,
+      "expected_rows": 2700,
+      "row_count_ok": true,
+      "finite_values_ok": true,
+      "fixed_fe_ok": true,
+      "passed": true
+    },
+    {
+      "experiment": "ablation",
+      "rows": 1050,
+      "expected_rows": 1050,
+      "row_count_ok": true,
+      "finite_values_ok": true,
+      "fixed_fe_ok": true,
+      "passed": true
+    },
+    {
+      "experiment": "discrete",
+      "rows": 450,
+      "expected_rows": 450,
+      "row_count_ok": true,
+      "finite_values_ok": true,
+      "fixed_fe_ok": true,
+      "passed": true
+    },
+    {
+      "experiment": "exact",
+      "rows": 150,
+      "expected_rows": 150,
+      "row_count_ok": true,
+      "finite_values_ok": true,
+      "fixed_fe_ok": true,
+      "passed": true
+    },
+    {
+      "experiment": "dynamic",
+      "rows": 600,
+      "expected_rows": 600,
+      "row_count_ok": true,
+      "finite_values_ok": true,
+      "fixed_fe_ok": true,
+      "passed": true
+    },
+    {
+      "experiment": "constraints",
+      "rows": 750,
+      "expected_rows": 750,
+      "row_count_ok": true,
+      "finite_values_ok": true,
+      "fixed_fe_ok": true,
+      "passed": true
+    },
+    {
+      "experiment": "robustness",
+      "rows": 750,
+      "expected_rows": 750,
+      "row_count_ok": true,
+      "finite_values_ok": true,
+      "fixed_fe_ok": true,
+      "passed": true
+    }
+  ]
+}
